@@ -1,0 +1,18 @@
+no,table,issue,column,records_affected,action,rationale
+1,users,Exact duplicate record (same user_id and all attributes),user_id (U0015),1,REMOVED (kept first occurrence; copy stored in quarantine),"Identical in every column, so no information is lost; double-counting would inflate users."
+2,users,Missing value,state,1,"RETAINED, filled with 'Unknown' and flagged",User is real and has events; dropping would understate user and event counts.
+3,users,Missing value,acquisition_channel,1,"RETAINED, filled with 'Unknown' and flagged",Same reasoning; channel cannot be inferred so it is not guessed.
+4,users,Dates stored as text,signup_date,120,CORRECTED: converted to ISO date (YYYY-MM-DD),Needed for date arithmetic and month grouping.
+5,events,Exact duplicate record (same event_id and all fields),event_id (E00006),1,REMOVED (kept first occurrence; copy stored in quarantine),"Identical in every column, i.e. a double-logged event."
+6,events,Unmatched user_id (not in users),user_id (U9999),1,"QUARANTINED (excluded from analysis, kept in quarantine.csv)","Cannot be attributed to a registered user, so it would break user-level metrics. Recommend asking product team whether U9999 is a test/internal account or a missed registration."
+7,events,Missing value,event_timestamp (E00031),1,RETAINED and flagged (timestamp_missing_flag=1); excluded from all date-based metrics automatically,"The event still happened, so it counts in totals by event_name/platform, but it cannot be placed in a month. Not imputed."
+8,events,Invalid / undefined value,event_name = 'unknown_event' (E00021),1,RETAINED and flagged (event_name_invalid_flag=1),Not in the 6-event taxonomy but is evidence of activity; kept visible as its own category so it is not hidden. Excluded from the funnel.
+9,events,"session_id reused by different users (observation, not changed)",session_id,365,FLAGGED in notes only; no change,"A session should belong to one user. Synthetic data, so session_id is NOT used as a key or to count sessions."
+10,chatbot_interactions,Exact duplicate record,interaction_id (C00041),1,REMOVED (kept first occurrence; copy stored in quarantine),Identical in every column.
+11,chatbot_interactions,Missing value,topic (C00013),1,"RETAINED, filled with 'Unknown' and flagged",Interaction is real; topic cannot be inferred.
+12,chatbot_interactions,Invalid value (negative; a conversation needs >= 1 message),message_count (C00026 = -1),1,CORRECTED to NULL and flagged (message_count_invalid_flag=1); row retained,"True value unknown, so not guessed. The interaction is still counted; it is excluded from message averages."
+13,chatbot_interactions,Unmatched user_id,user_id,0,None needed,Checked: all interaction user_ids exist in users.
+14,events,Check: event dated before user's signup_date,event_timestamp,0,None needed,"Checked, none found."
+15,chatbot_interactions,Check: interaction dated before signup_date,interaction_timestamp,0,None needed,"Checked, none found."
+16,all,Check: category spelling / case / whitespace inconsistencies,all categorical columns,0,None needed,Checked value lists; no variants such as 'web' vs 'Web'.
+17,events,Check: event platform differs from user's registered platform,platform,0,None needed,Checked; always equal to the user's platform.

@@ -1,0 +1,8 @@
+event_name,web,android,whatsapp,total_events
+app_open,117,118,76,311
+content_view,132,95,72,299
+chatbot_message_sent,115,87,79,281
+chatbot_start,76,73,49,198
+service_info_view,60,47,56,163
+return_visit,48,37,41,126
+unknown_event,0,1,0,1

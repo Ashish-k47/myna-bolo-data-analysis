@@ -1,0 +1,7 @@
+stage,users
+1. Registered,120
+2. Active (>=1 valid event),120
+3. Started chatbot (chatbot_start),90
+4. Sent a chatbot message,78
+5. Received an Answered response,76
+6. Returned in a later calendar month,76

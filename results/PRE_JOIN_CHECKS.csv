@@ -1,0 +1,6 @@
+check_name,problem_rows
+events with no matching user,0
+chatbot rows with no matching user,0
+duplicate user_id in users,0
+duplicate event_id in events,0
+duplicate interaction_id in chatbot_interactions,0

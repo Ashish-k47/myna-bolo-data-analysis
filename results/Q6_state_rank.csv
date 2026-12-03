@@ -1,0 +1,6 @@
+state_rank,dense_rank,state,registered_users,pct_of_users,cumulative_pct
+1,1,Maharashtra,56,46.7,46.7
+2,2,Andhra Pradesh,30,25.0,71.7
+3,3,Karnataka,22,18.3,90.0
+4,4,Haryana,11,9.2,99.2
+5,5,Unknown,1,0.8,100.0

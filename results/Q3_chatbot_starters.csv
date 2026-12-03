@@ -1,0 +1,4 @@
+definition,users,registered_users,pct_of_registered
+A. has a chatbot_start event (PRIMARY),90,120,75.0
+B. has a row in chatbot_interactions,119,120,99.2
+C. any chatbot signal (start/message event OR interaction row),119,120,99.2

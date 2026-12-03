@@ -1,0 +1,121 @@
+user_id,signup_date,state,age_group,acquisition_channel,platform,state_missing_flag,channel_missing_flag
+U0001,2026-10-21,Maharashtra,35-44,Referral,Android,0,0
+U0002,2026-08-18,Karnataka,18-24,Partner organisation,Android,0,0
+U0003,2026-08-04,Maharashtra,25-34,Community outreach,Web,0,0
+U0004,2026-08-26,Andhra Pradesh,45+,Referral,WhatsApp,0,0
+U0005,2026-10-15,Maharashtra,18-24,Referral,Web,0,0
+U0006,2026-09-24,Maharashtra,25-34,Referral,WhatsApp,0,0
+U0007,2026-08-14,Maharashtra,18-24,Social media,WhatsApp,0,0
+U0008,2026-10-17,Unknown,18-24,Partner organisation,Web,1,0
+U0009,2026-08-16,Haryana,45+,Community outreach,Web,0,0
+U0010,2026-09-07,Karnataka,35-44,Referral,Web,0,0
+U0011,2026-08-09,Maharashtra,25-34,Social media,Android,0,0
+U0012,2026-08-30,Karnataka,45+,Social media,WhatsApp,0,0
+U0013,2026-10-21,Karnataka,25-34,Social media,WhatsApp,0,0
+U0014,2026-08-27,Andhra Pradesh,18-24,Referral,Web,0,0
+U0015,2026-09-01,Maharashtra,45+,Social media,Web,0,0
+U0016,2026-10-28,Andhra Pradesh,35-44,Community outreach,Android,0,0
+U0017,2026-08-05,Karnataka,45+,Social media,Android,0,0
+U0018,2026-08-28,Haryana,35-44,Referral,Web,0,0
+U0019,2026-10-03,Maharashtra,45+,Referral,WhatsApp,0,0
+U0020,2026-08-18,Maharashtra,35-44,Unknown,Web,0,1
+U0021,2026-09-21,Maharashtra,25-34,Partner organisation,Android,0,0
+U0022,2026-08-07,Karnataka,25-34,Referral,Web,0,0
+U0023,2026-09-24,Andhra Pradesh,45+,Partner organisation,Web,0,0
+U0024,2026-09-29,Andhra Pradesh,18-24,Community outreach,Web,0,0
+U0025,2026-10-08,Karnataka,35-44,Community outreach,WhatsApp,0,0
+U0026,2026-09-25,Maharashtra,18-24,Social media,Web,0,0
+U0027,2026-08-23,Andhra Pradesh,18-24,Social media,Web,0,0
+U0028,2026-10-04,Andhra Pradesh,25-34,Social media,Android,0,0
+U0029,2026-10-09,Haryana,18-24,Social media,WhatsApp,0,0
+U0030,2026-08-03,Maharashtra,35-44,Social media,Android,0,0
+U0031,2026-08-08,Maharashtra,18-24,Community outreach,Web,0,0
+U0032,2026-10-02,Karnataka,25-34,Referral,Web,0,0
+U0033,2026-09-30,Haryana,25-34,Social media,Web,0,0
+U0034,2026-10-17,Maharashtra,25-34,Referral,Web,0,0
+U0035,2026-09-09,Maharashtra,35-44,Partner organisation,Web,0,0
+U0036,2026-09-27,Maharashtra,25-34,Community outreach,WhatsApp,0,0
+U0037,2026-08-03,Andhra Pradesh,25-34,Referral,Android,0,0
+U0038,2026-08-10,Andhra Pradesh,18-24,Referral,Android,0,0
+U0039,2026-08-05,Karnataka,18-24,Referral,WhatsApp,0,0
+U0040,2026-10-25,Andhra Pradesh,25-34,Partner organisation,Android,0,0
+U0041,2026-09-30,Karnataka,25-34,Community outreach,Android,0,0
+U0042,2026-10-24,Maharashtra,45+,Partner organisation,WhatsApp,0,0
+U0043,2026-08-07,Andhra Pradesh,18-24,Community outreach,WhatsApp,0,0
+U0044,2026-09-13,Karnataka,18-24,Referral,Android,0,0
+U0045,2026-08-25,Andhra Pradesh,25-34,Partner organisation,Android,0,0
+U0046,2026-09-05,Maharashtra,18-24,Partner organisation,Web,0,0
+U0047,2026-08-13,Maharashtra,18-24,Community outreach,Android,0,0
+U0048,2026-08-22,Maharashtra,45+,Referral,WhatsApp,0,0
+U0049,2026-08-08,Maharashtra,18-24,Partner organisation,WhatsApp,0,0
+U0050,2026-09-28,Maharashtra,45+,Referral,Android,0,0
+U0051,2026-09-07,Maharashtra,18-24,Community outreach,Web,0,0
+U0052,2026-09-10,Maharashtra,45+,Referral,Android,0,0
+U0053,2026-10-05,Maharashtra,25-34,Community outreach,Web,0,0
+U0054,2026-08-09,Andhra Pradesh,25-34,Partner organisation,Android,0,0
+U0055,2026-10-12,Maharashtra,18-24,Community outreach,WhatsApp,0,0
+U0056,2026-10-24,Andhra Pradesh,35-44,Social media,Android,0,0
+U0057,2026-10-25,Andhra Pradesh,25-34,Social media,WhatsApp,0,0
+U0058,2026-08-17,Andhra Pradesh,35-44,Partner organisation,WhatsApp,0,0
+U0059,2026-08-10,Maharashtra,18-24,Community outreach,Web,0,0
+U0060,2026-08-28,Andhra Pradesh,25-34,Social media,Android,0,0
+U0061,2026-09-01,Maharashtra,25-34,Partner organisation,Web,0,0
+U0062,2026-09-08,Andhra Pradesh,18-24,Social media,Web,0,0
+U0063,2026-08-14,Haryana,25-34,Social media,Android,0,0
+U0064,2026-08-14,Karnataka,25-34,Social media,WhatsApp,0,0
+U0065,2026-10-17,Maharashtra,35-44,Referral,Web,0,0
+U0066,2026-10-21,Karnataka,45+,Social media,Android,0,0
+U0067,2026-08-12,Andhra Pradesh,35-44,Community outreach,Android,0,0
+U0068,2026-09-12,Karnataka,35-44,Referral,Web,0,0
+U0069,2026-09-26,Andhra Pradesh,45+,Community outreach,Android,0,0
+U0070,2026-08-10,Haryana,25-34,Community outreach,WhatsApp,0,0
+U0071,2026-10-14,Andhra Pradesh,45+,Referral,Android,0,0
+U0072,2026-09-09,Maharashtra,18-24,Social media,Android,0,0
+U0073,2026-10-27,Maharashtra,18-24,Social media,Web,0,0
+U0074,2026-09-22,Haryana,25-34,Referral,Android,0,0
+U0075,2026-08-23,Karnataka,18-24,Referral,Web,0,0
+U0076,2026-09-12,Karnataka,45+,Referral,WhatsApp,0,0
+U0077,2026-08-21,Karnataka,18-24,Partner organisation,Android,0,0
+U0078,2026-09-30,Maharashtra,45+,Social media,WhatsApp,0,0
+U0079,2026-08-30,Maharashtra,25-34,Partner organisation,WhatsApp,0,0
+U0080,2026-09-05,Karnataka,35-44,Social media,Web,0,0
+U0081,2026-10-05,Maharashtra,35-44,Community outreach,Android,0,0
+U0082,2026-09-03,Maharashtra,35-44,Community outreach,Android,0,0
+U0083,2026-10-16,Maharashtra,35-44,Partner organisation,Web,0,0
+U0084,2026-10-05,Maharashtra,25-34,Social media,Android,0,0
+U0085,2026-09-25,Maharashtra,25-34,Social media,WhatsApp,0,0
+U0086,2026-08-09,Haryana,35-44,Social media,Web,0,0
+U0087,2026-08-16,Andhra Pradesh,35-44,Social media,Web,0,0
+U0088,2026-09-22,Maharashtra,35-44,Referral,Android,0,0
+U0089,2026-09-23,Andhra Pradesh,45+,Referral,Web,0,0
+U0090,2026-10-12,Maharashtra,18-24,Social media,WhatsApp,0,0
+U0091,2026-08-27,Maharashtra,35-44,Partner organisation,WhatsApp,0,0
+U0092,2026-09-26,Andhra Pradesh,45+,Referral,Web,0,0
+U0093,2026-08-11,Maharashtra,35-44,Community outreach,Android,0,0
+U0094,2026-10-26,Maharashtra,25-34,Referral,Android,0,0
+U0095,2026-08-06,Maharashtra,45+,Community outreach,WhatsApp,0,0
+U0096,2026-09-23,Karnataka,25-34,Partner organisation,WhatsApp,0,0
+U0097,2026-09-21,Maharashtra,18-24,Community outreach,WhatsApp,0,0
+U0098,2026-08-29,Maharashtra,45+,Community outreach,Web,0,0
+U0099,2026-09-01,Haryana,18-24,Partner organisation,Android,0,0
+U0100,2026-09-29,Andhra Pradesh,35-44,Partner organisation,Web,0,0
+U0101,2026-10-04,Maharashtra,45+,Referral,Web,0,0
+U0102,2026-09-30,Maharashtra,25-34,Social media,Web,0,0
+U0103,2026-10-02,Andhra Pradesh,35-44,Partner organisation,Android,0,0
+U0104,2026-09-06,Maharashtra,35-44,Social media,Web,0,0
+U0105,2026-08-11,Maharashtra,25-34,Partner organisation,Web,0,0
+U0106,2026-08-20,Andhra Pradesh,18-24,Partner organisation,WhatsApp,0,0
+U0107,2026-09-12,Andhra Pradesh,45+,Community outreach,Android,0,0
+U0108,2026-09-23,Maharashtra,18-24,Partner organisation,WhatsApp,0,0
+U0109,2026-08-01,Haryana,35-44,Partner organisation,WhatsApp,0,0
+U0110,2026-10-08,Karnataka,25-34,Partner organisation,Android,0,0
+U0111,2026-09-04,Maharashtra,18-24,Partner organisation,WhatsApp,0,0
+U0112,2026-10-25,Andhra Pradesh,45+,Referral,WhatsApp,0,0
+U0113,2026-08-17,Haryana,18-24,Partner organisation,Web,0,0
+U0114,2026-10-12,Andhra Pradesh,18-24,Partner organisation,Android,0,0
+U0115,2026-09-29,Maharashtra,35-44,Partner organisation,WhatsApp,0,0
+U0116,2026-08-28,Maharashtra,35-44,Partner organisation,WhatsApp,0,0
+U0117,2026-09-23,Maharashtra,18-24,Partner organisation,Android,0,0
+U0118,2026-10-09,Maharashtra,35-44,Referral,Web,0,0
+U0119,2026-08-09,Karnataka,18-24,Community outreach,Android,0,0
+U0120,2026-08-26,Karnataka,25-34,Referral,Android,0,0

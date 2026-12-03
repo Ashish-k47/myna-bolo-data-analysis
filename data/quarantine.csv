@@ -1,0 +1,5 @@
+source_table,reason,user_id,signup_date,state,age_group,acquisition_channel,platform,event_id,event_name,event_timestamp,session_id,interaction_id,interaction_timestamp,topic,response_status,message_count
+users,exact duplicate of earlier row,U0015,2026-09-01,Maharashtra,45+,Social media,Web,,,,,,,,,
+events,exact duplicate of earlier row,U0001,,,,,Android,E00006,chatbot_message_sent,2027-01-09 07:06:00,S0155,,,,,
+events,user_id not found in users (orphan),U9999,,,,,Android,E00011,app_open,2027-01-10 14:45:00,S0091,,,,,
+chatbot_interactions,exact duplicate of earlier row,U0092,,,,,,,,,,C00041,2026-11-28 19:00:00,Menstrual health,Answered,5.0

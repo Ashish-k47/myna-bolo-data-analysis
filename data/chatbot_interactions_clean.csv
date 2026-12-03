@@ -1,0 +1,451 @@
+interaction_id,user_id,interaction_timestamp,topic,response_status,message_count,topic_missing_flag,message_count_invalid_flag
+C00001,U0082,2026-09-18 22:00:00,Menstrual health,Answered,3.0,0,0
+C00002,U0049,2026-10-31 20:00:00,Nearby services,Escalated,3.0,0,0
+C00003,U0115,2026-10-13 22:00:00,Nutrition,Answered,8.0,0,0
+C00004,U0085,2026-10-04 20:00:00,Mental wellbeing,Unanswered,5.0,0,0
+C00005,U0099,2026-10-25 22:00:00,General health,Answered,6.0,0,0
+C00006,U0033,2026-10-20 02:00:00,Reproductive health,Answered,7.0,0,0
+C00007,U0050,2026-11-09 01:00:00,Reproductive health,Unanswered,5.0,0,0
+C00008,U0023,2026-11-19 02:00:00,Mental wellbeing,Unanswered,4.0,0,0
+C00009,U0079,2026-10-19 05:00:00,General health,Answered,3.0,0,0
+C00010,U0070,2026-10-04 06:00:00,Nearby services,Answered,8.0,0,0
+C00011,U0092,2026-10-29 03:00:00,Menstrual health,Answered,5.0,0,0
+C00012,U0100,2026-11-25 00:00:00,Mental wellbeing,Answered,1.0,0,0
+C00013,U0120,2026-08-30 21:00:00,Unknown,Answered,6.0,1,0
+C00014,U0116,2026-10-17 18:00:00,Menstrual health,Answered,8.0,0,0
+C00015,U0062,2026-11-02 12:00:00,General health,Escalated,2.0,0,0
+C00016,U0070,2026-09-07 00:00:00,Mental wellbeing,Unanswered,8.0,0,0
+C00017,U0016,2027-01-08 17:00:00,Reproductive health,Answered,5.0,0,0
+C00018,U0052,2026-09-17 20:00:00,General health,Answered,6.0,0,0
+C00019,U0011,2026-10-06 09:00:00,General health,Answered,1.0,0,0
+C00020,U0050,2026-12-21 06:00:00,Reproductive health,Answered,2.0,0,0
+C00021,U0081,2026-11-19 15:00:00,Menstrual health,Escalated,8.0,0,0
+C00022,U0095,2026-08-30 04:00:00,Menstrual health,Answered,4.0,0,0
+C00023,U0063,2026-10-02 02:00:00,Nearby services,Answered,8.0,0,0
+C00024,U0069,2026-11-22 00:00:00,Menstrual health,Answered,6.0,0,0
+C00025,U0101,2026-10-09 12:00:00,Menstrual health,Answered,8.0,0,0
+C00026,U0087,2026-10-23 04:00:00,General health,Answered,,0,1
+C00027,U0005,2026-11-02 15:00:00,General health,Answered,1.0,0,0
+C00028,U0032,2026-12-24 04:00:00,Menstrual health,Answered,1.0,0,0
+C00029,U0116,2026-10-06 03:00:00,Mental wellbeing,Answered,2.0,0,0
+C00030,U0105,2026-08-24 03:00:00,Mental wellbeing,Answered,4.0,0,0
+C00031,U0009,2026-09-10 13:00:00,Reproductive health,Escalated,7.0,0,0
+C00032,U0042,2026-11-08 21:00:00,Nearby services,Answered,6.0,0,0
+C00033,U0108,2026-10-20 01:00:00,Nearby services,Answered,2.0,0,0
+C00034,U0016,2026-12-02 04:00:00,Mental wellbeing,Answered,6.0,0,0
+C00035,U0071,2026-11-04 14:00:00,Nutrition,Unanswered,1.0,0,0
+C00036,U0018,2026-09-09 20:00:00,Nearby services,Answered,3.0,0,0
+C00037,U0003,2026-10-05 02:00:00,Menstrual health,Answered,2.0,0,0
+C00038,U0091,2026-11-18 18:00:00,Reproductive health,Answered,8.0,0,0
+C00039,U0089,2026-10-09 06:00:00,Nutrition,Answered,8.0,0,0
+C00040,U0053,2026-11-04 05:00:00,Nearby services,Answered,3.0,0,0
+C00041,U0092,2026-11-28 19:00:00,Menstrual health,Answered,5.0,0,0
+C00042,U0045,2026-10-17 00:00:00,Nearby services,Answered,2.0,0,0
+C00043,U0068,2026-09-24 19:00:00,Reproductive health,Escalated,4.0,0,0
+C00044,U0060,2026-11-16 21:00:00,Nutrition,Answered,4.0,0,0
+C00045,U0015,2026-09-20 21:00:00,Mental wellbeing,Answered,3.0,0,0
+C00046,U0086,2026-08-14 01:00:00,General health,Answered,4.0,0,0
+C00047,U0056,2026-11-25 10:00:00,Nearby services,Escalated,8.0,0,0
+C00048,U0006,2026-10-07 23:00:00,Menstrual health,Unanswered,3.0,0,0
+C00049,U0021,2026-09-24 15:00:00,Nearby services,Answered,4.0,0,0
+C00050,U0093,2026-10-06 18:00:00,Nearby services,Answered,4.0,0,0
+C00051,U0096,2026-11-03 07:00:00,Menstrual health,Answered,2.0,0,0
+C00052,U0031,2026-09-29 06:00:00,Mental wellbeing,Escalated,2.0,0,0
+C00053,U0061,2026-11-14 15:00:00,Menstrual health,Escalated,3.0,0,0
+C00054,U0028,2026-12-21 14:00:00,Nutrition,Answered,3.0,0,0
+C00055,U0059,2026-09-03 20:00:00,Reproductive health,Unanswered,4.0,0,0
+C00056,U0043,2026-08-23 01:00:00,General health,Answered,5.0,0,0
+C00057,U0018,2026-09-11 14:00:00,Mental wellbeing,Answered,6.0,0,0
+C00058,U0029,2026-11-15 19:00:00,Nutrition,Escalated,3.0,0,0
+C00059,U0074,2026-12-01 07:00:00,Menstrual health,Answered,8.0,0,0
+C00060,U0111,2026-10-01 18:00:00,Mental wellbeing,Escalated,5.0,0,0
+C00061,U0002,2026-10-11 23:00:00,Nutrition,Answered,7.0,0,0
+C00062,U0075,2026-09-20 18:00:00,Nutrition,Unanswered,1.0,0,0
+C00063,U0054,2026-08-14 01:00:00,Mental wellbeing,Answered,1.0,0,0
+C00064,U0055,2026-12-18 12:00:00,Mental wellbeing,Escalated,2.0,0,0
+C00065,U0058,2026-10-19 07:00:00,Menstrual health,Answered,1.0,0,0
+C00066,U0089,2026-11-14 06:00:00,Nutrition,Answered,4.0,0,0
+C00067,U0083,2026-10-27 00:00:00,Mental wellbeing,Answered,3.0,0,0
+C00068,U0091,2026-10-24 18:00:00,General health,Answered,8.0,0,0
+C00069,U0060,2026-09-14 22:00:00,Mental wellbeing,Answered,6.0,0,0
+C00070,U0081,2026-12-03 22:00:00,General health,Answered,2.0,0,0
+C00071,U0050,2026-11-09 16:00:00,Menstrual health,Answered,5.0,0,0
+C00072,U0090,2026-12-29 17:00:00,Nearby services,Escalated,2.0,0,0
+C00073,U0080,2026-10-17 23:00:00,Menstrual health,Answered,6.0,0,0
+C00074,U0114,2026-10-18 03:00:00,Mental wellbeing,Answered,1.0,0,0
+C00075,U0047,2026-09-28 05:00:00,General health,Answered,2.0,0,0
+C00076,U0072,2026-10-05 04:00:00,Reproductive health,Answered,2.0,0,0
+C00077,U0084,2026-12-05 23:00:00,Nearby services,Escalated,4.0,0,0
+C00078,U0097,2026-10-19 10:00:00,Reproductive health,Escalated,7.0,0,0
+C00079,U0036,2026-10-03 02:00:00,Reproductive health,Answered,8.0,0,0
+C00080,U0065,2026-12-23 03:00:00,Mental wellbeing,Answered,5.0,0,0
+C00081,U0058,2026-11-04 11:00:00,General health,Unanswered,2.0,0,0
+C00082,U0025,2026-12-05 02:00:00,Menstrual health,Answered,3.0,0,0
+C00083,U0037,2026-08-12 03:00:00,Nutrition,Answered,3.0,0,0
+C00084,U0064,2026-09-02 06:00:00,Nearby services,Unanswered,1.0,0,0
+C00085,U0038,2026-10-02 21:00:00,Nearby services,Unanswered,8.0,0,0
+C00086,U0045,2026-10-17 14:00:00,General health,Answered,5.0,0,0
+C00087,U0025,2026-10-16 00:00:00,Nutrition,Escalated,6.0,0,0
+C00088,U0053,2026-12-18 10:00:00,General health,Answered,6.0,0,0
+C00089,U0063,2026-10-28 21:00:00,General health,Answered,8.0,0,0
+C00090,U0059,2026-09-17 18:00:00,Nutrition,Escalated,5.0,0,0
+C00091,U0022,2026-09-09 07:00:00,Mental wellbeing,Answered,5.0,0,0
+C00092,U0099,2026-09-07 04:00:00,Reproductive health,Answered,3.0,0,0
+C00093,U0080,2026-09-25 22:00:00,Nearby services,Answered,3.0,0,0
+C00094,U0108,2026-12-17 04:00:00,Nutrition,Answered,1.0,0,0
+C00095,U0041,2026-12-12 04:00:00,Mental wellbeing,Answered,3.0,0,0
+C00096,U0027,2026-11-02 22:00:00,Menstrual health,Answered,6.0,0,0
+C00097,U0019,2026-11-19 14:00:00,Nearby services,Unanswered,5.0,0,0
+C00098,U0016,2026-10-31 12:00:00,Mental wellbeing,Answered,8.0,0,0
+C00099,U0119,2026-09-18 04:00:00,Menstrual health,Unanswered,6.0,0,0
+C00100,U0083,2026-11-22 15:00:00,Reproductive health,Unanswered,3.0,0,0
+C00101,U0103,2026-12-13 23:00:00,Mental wellbeing,Answered,2.0,0,0
+C00102,U0094,2026-12-26 01:00:00,Nutrition,Answered,2.0,0,0
+C00103,U0040,2026-10-28 12:00:00,Nearby services,Escalated,8.0,0,0
+C00104,U0046,2026-09-16 10:00:00,Menstrual health,Answered,4.0,0,0
+C00105,U0075,2026-10-29 07:00:00,Reproductive health,Answered,2.0,0,0
+C00106,U0069,2026-11-22 21:00:00,General health,Unanswered,7.0,0,0
+C00107,U0025,2026-12-09 10:00:00,Nearby services,Answered,1.0,0,0
+C00108,U0117,2026-12-17 11:00:00,Mental wellbeing,Answered,7.0,0,0
+C00109,U0048,2026-10-10 11:00:00,Menstrual health,Answered,6.0,0,0
+C00110,U0040,2026-12-21 17:00:00,Menstrual health,Answered,8.0,0,0
+C00111,U0095,2026-09-28 14:00:00,Reproductive health,Answered,7.0,0,0
+C00112,U0094,2026-12-18 04:00:00,Nearby services,Answered,3.0,0,0
+C00113,U0027,2026-09-30 15:00:00,Nearby services,Unanswered,2.0,0,0
+C00114,U0120,2026-11-09 12:00:00,Menstrual health,Answered,5.0,0,0
+C00115,U0054,2026-08-31 17:00:00,Mental wellbeing,Answered,3.0,0,0
+C00116,U0026,2026-10-18 12:00:00,Reproductive health,Answered,1.0,0,0
+C00117,U0106,2026-09-27 18:00:00,Reproductive health,Answered,8.0,0,0
+C00118,U0029,2026-10-12 00:00:00,Nutrition,Answered,8.0,0,0
+C00119,U0016,2027-01-19 21:00:00,Reproductive health,Answered,8.0,0,0
+C00120,U0117,2026-12-14 07:00:00,Menstrual health,Answered,5.0,0,0
+C00121,U0064,2026-08-22 19:00:00,General health,Answered,8.0,0,0
+C00122,U0073,2026-12-21 08:00:00,General health,Answered,2.0,0,0
+C00123,U0048,2026-10-26 23:00:00,Nearby services,Answered,5.0,0,0
+C00124,U0021,2026-12-04 01:00:00,Nutrition,Answered,3.0,0,0
+C00125,U0046,2026-09-25 01:00:00,Reproductive health,Answered,6.0,0,0
+C00126,U0007,2026-09-20 09:00:00,Nearby services,Answered,2.0,0,0
+C00127,U0066,2026-11-14 20:00:00,Nutrition,Answered,3.0,0,0
+C00128,U0070,2026-09-20 10:00:00,General health,Escalated,5.0,0,0
+C00129,U0088,2026-11-07 03:00:00,Nearby services,Answered,3.0,0,0
+C00130,U0002,2026-09-04 16:00:00,Reproductive health,Answered,8.0,0,0
+C00131,U0053,2026-11-17 05:00:00,Menstrual health,Answered,4.0,0,0
+C00132,U0107,2026-10-06 17:00:00,Nearby services,Answered,2.0,0,0
+C00133,U0054,2026-10-06 02:00:00,Menstrual health,Escalated,1.0,0,0
+C00134,U0062,2026-10-22 09:00:00,General health,Answered,8.0,0,0
+C00135,U0114,2026-12-27 16:00:00,Reproductive health,Answered,5.0,0,0
+C00136,U0004,2026-09-10 07:00:00,Nutrition,Escalated,3.0,0,0
+C00137,U0089,2026-10-22 09:00:00,Nutrition,Answered,2.0,0,0
+C00138,U0055,2026-10-26 02:00:00,Menstrual health,Answered,7.0,0,0
+C00139,U0006,2026-10-19 03:00:00,Menstrual health,Escalated,1.0,0,0
+C00140,U0061,2026-09-16 08:00:00,Menstrual health,Answered,1.0,0,0
+C00141,U0097,2026-10-03 03:00:00,Nearby services,Answered,4.0,0,0
+C00142,U0024,2026-12-23 11:00:00,Menstrual health,Answered,5.0,0,0
+C00143,U0075,2026-10-06 11:00:00,Nutrition,Escalated,4.0,0,0
+C00144,U0065,2026-12-28 02:00:00,Menstrual health,Escalated,1.0,0,0
+C00145,U0068,2026-10-09 22:00:00,Nutrition,Unanswered,3.0,0,0
+C00146,U0116,2026-11-04 00:00:00,General health,Answered,4.0,0,0
+C00147,U0118,2026-12-12 22:00:00,Mental wellbeing,Answered,3.0,0,0
+C00148,U0057,2026-11-07 05:00:00,Reproductive health,Unanswered,7.0,0,0
+C00149,U0028,2026-12-08 07:00:00,Mental wellbeing,Answered,6.0,0,0
+C00150,U0016,2026-12-26 03:00:00,Nearby services,Answered,6.0,0,0
+C00151,U0091,2026-10-02 17:00:00,General health,Answered,6.0,0,0
+C00152,U0064,2026-08-28 12:00:00,Reproductive health,Answered,5.0,0,0
+C00153,U0088,2026-11-17 07:00:00,Nearby services,Answered,7.0,0,0
+C00154,U0025,2026-10-16 15:00:00,General health,Answered,1.0,0,0
+C00155,U0087,2026-10-17 21:00:00,Menstrual health,Answered,2.0,0,0
+C00156,U0016,2026-11-15 12:00:00,Mental wellbeing,Answered,2.0,0,0
+C00157,U0095,2026-08-27 02:00:00,Reproductive health,Unanswered,6.0,0,0
+C00158,U0026,2026-12-10 12:00:00,Menstrual health,Answered,7.0,0,0
+C00159,U0093,2026-10-13 08:00:00,General health,Answered,5.0,0,0
+C00160,U0097,2026-12-12 12:00:00,Reproductive health,Answered,7.0,0,0
+C00161,U0063,2026-10-18 08:00:00,Nutrition,Answered,2.0,0,0
+C00162,U0016,2026-11-29 15:00:00,Mental wellbeing,Answered,3.0,0,0
+C00163,U0004,2026-09-07 23:00:00,Menstrual health,Escalated,8.0,0,0
+C00164,U0087,2026-08-19 05:00:00,Mental wellbeing,Answered,6.0,0,0
+C00165,U0020,2026-09-25 19:00:00,Nearby services,Answered,2.0,0,0
+C00166,U0085,2026-11-30 15:00:00,Mental wellbeing,Answered,8.0,0,0
+C00167,U0063,2026-10-17 08:00:00,Nearby services,Answered,1.0,0,0
+C00168,U0098,2026-09-02 13:00:00,Menstrual health,Answered,6.0,0,0
+C00169,U0110,2026-11-25 14:00:00,Mental wellbeing,Answered,3.0,0,0
+C00170,U0072,2026-12-02 09:00:00,General health,Answered,7.0,0,0
+C00171,U0018,2026-10-06 22:00:00,Mental wellbeing,Answered,2.0,0,0
+C00172,U0073,2026-12-28 21:00:00,Nearby services,Answered,8.0,0,0
+C00173,U0061,2026-11-11 05:00:00,Nearby services,Answered,5.0,0,0
+C00174,U0064,2026-10-28 12:00:00,Nearby services,Answered,5.0,0,0
+C00175,U0042,2026-10-31 00:00:00,Nearby services,Answered,6.0,0,0
+C00176,U0045,2026-11-07 00:00:00,General health,Answered,2.0,0,0
+C00177,U0055,2026-11-25 11:00:00,Mental wellbeing,Answered,4.0,0,0
+C00178,U0032,2026-11-01 20:00:00,Reproductive health,Answered,2.0,0,0
+C00179,U0112,2026-12-03 03:00:00,Reproductive health,Answered,6.0,0,0
+C00180,U0005,2026-12-12 21:00:00,Mental wellbeing,Answered,7.0,0,0
+C00181,U0035,2026-09-11 22:00:00,Mental wellbeing,Answered,6.0,0,0
+C00182,U0049,2026-10-20 12:00:00,Reproductive health,Answered,8.0,0,0
+C00183,U0013,2026-11-16 10:00:00,Mental wellbeing,Answered,6.0,0,0
+C00184,U0022,2026-10-24 09:00:00,Reproductive health,Unanswered,4.0,0,0
+C00185,U0064,2026-11-03 02:00:00,Nearby services,Answered,5.0,0,0
+C00186,U0007,2026-09-21 18:00:00,Mental wellbeing,Escalated,2.0,0,0
+C00187,U0092,2026-12-09 03:00:00,Nearby services,Answered,2.0,0,0
+C00188,U0073,2027-01-02 15:00:00,Mental wellbeing,Answered,2.0,0,0
+C00189,U0084,2026-11-12 16:00:00,Reproductive health,Answered,6.0,0,0
+C00190,U0026,2026-11-17 12:00:00,Reproductive health,Answered,8.0,0,0
+C00191,U0086,2026-10-18 05:00:00,Menstrual health,Answered,3.0,0,0
+C00192,U0074,2026-11-24 06:00:00,General health,Unanswered,8.0,0,0
+C00193,U0035,2026-11-29 17:00:00,Nearby services,Escalated,7.0,0,0
+C00194,U0120,2026-11-06 23:00:00,General health,Answered,4.0,0,0
+C00195,U0047,2026-10-11 04:00:00,Nutrition,Answered,5.0,0,0
+C00196,U0109,2026-09-25 13:00:00,Reproductive health,Escalated,2.0,0,0
+C00197,U0082,2026-09-29 13:00:00,Reproductive health,Escalated,3.0,0,0
+C00198,U0033,2026-12-15 07:00:00,Mental wellbeing,Answered,3.0,0,0
+C00199,U0025,2026-10-11 07:00:00,Reproductive health,Answered,7.0,0,0
+C00200,U0055,2027-01-02 01:00:00,Nutrition,Answered,3.0,0,0
+C00201,U0004,2026-09-28 08:00:00,General health,Answered,1.0,0,0
+C00202,U0093,2026-10-12 00:00:00,Menstrual health,Escalated,2.0,0,0
+C00203,U0041,2026-12-16 09:00:00,Menstrual health,Unanswered,7.0,0,0
+C00204,U0115,2026-11-14 21:00:00,General health,Escalated,7.0,0,0
+C00205,U0108,2026-10-10 07:00:00,Menstrual health,Answered,2.0,0,0
+C00206,U0067,2026-11-05 18:00:00,Nearby services,Answered,2.0,0,0
+C00207,U0031,2026-10-23 03:00:00,Reproductive health,Answered,7.0,0,0
+C00208,U0104,2026-10-06 13:00:00,Nutrition,Answered,3.0,0,0
+C00209,U0028,2026-11-08 14:00:00,Mental wellbeing,Answered,1.0,0,0
+C00210,U0063,2026-10-21 11:00:00,General health,Unanswered,6.0,0,0
+C00211,U0070,2026-10-03 15:00:00,General health,Answered,5.0,0,0
+C00212,U0113,2026-09-04 11:00:00,Mental wellbeing,Answered,5.0,0,0
+C00213,U0003,2026-10-25 19:00:00,Menstrual health,Escalated,1.0,0,0
+C00214,U0089,2026-12-17 07:00:00,Reproductive health,Answered,5.0,0,0
+C00215,U0082,2026-10-19 21:00:00,Menstrual health,Answered,4.0,0,0
+C00216,U0110,2026-12-03 12:00:00,Menstrual health,Unanswered,7.0,0,0
+C00217,U0119,2026-09-10 09:00:00,Menstrual health,Unanswered,4.0,0,0
+C00218,U0039,2026-08-31 05:00:00,Mental wellbeing,Answered,7.0,0,0
+C00219,U0102,2026-10-04 08:00:00,Menstrual health,Escalated,8.0,0,0
+C00220,U0061,2026-10-23 10:00:00,General health,Answered,2.0,0,0
+C00221,U0106,2026-09-09 22:00:00,Reproductive health,Answered,6.0,0,0
+C00222,U0054,2026-10-25 23:00:00,Nearby services,Answered,8.0,0,0
+C00223,U0089,2026-09-26 01:00:00,General health,Answered,8.0,0,0
+C00224,U0102,2026-12-21 04:00:00,Menstrual health,Answered,5.0,0,0
+C00225,U0041,2026-12-12 02:00:00,Menstrual health,Answered,3.0,0,0
+C00226,U0109,2026-10-16 21:00:00,Mental wellbeing,Escalated,6.0,0,0
+C00227,U0058,2026-10-17 23:00:00,Nutrition,Answered,6.0,0,0
+C00228,U0103,2026-11-07 06:00:00,Menstrual health,Answered,3.0,0,0
+C00229,U0051,2026-10-25 18:00:00,Nutrition,Answered,1.0,0,0
+C00230,U0119,2026-10-19 20:00:00,Nearby services,Answered,2.0,0,0
+C00231,U0060,2026-09-22 08:00:00,General health,Escalated,1.0,0,0
+C00232,U0052,2026-11-28 13:00:00,Nearby services,Answered,2.0,0,0
+C00233,U0048,2026-09-12 18:00:00,Menstrual health,Answered,7.0,0,0
+C00234,U0099,2026-10-29 21:00:00,Mental wellbeing,Answered,4.0,0,0
+C00235,U0025,2026-11-11 09:00:00,General health,Answered,3.0,0,0
+C00236,U0056,2026-11-19 19:00:00,Nutrition,Unanswered,5.0,0,0
+C00237,U0094,2026-11-19 13:00:00,Nutrition,Answered,3.0,0,0
+C00238,U0004,2026-10-02 08:00:00,Nutrition,Answered,4.0,0,0
+C00239,U0048,2026-11-04 21:00:00,General health,Answered,1.0,0,0
+C00240,U0061,2026-09-18 10:00:00,General health,Answered,4.0,0,0
+C00241,U0092,2026-11-14 22:00:00,Mental wellbeing,Answered,5.0,0,0
+C00242,U0010,2026-09-19 17:00:00,Menstrual health,Answered,4.0,0,0
+C00243,U0061,2026-10-16 19:00:00,General health,Unanswered,1.0,0,0
+C00244,U0001,2026-11-22 16:00:00,Nearby services,Answered,7.0,0,0
+C00245,U0086,2026-09-25 04:00:00,Nearby services,Answered,3.0,0,0
+C00246,U0034,2026-11-07 16:00:00,Mental wellbeing,Unanswered,8.0,0,0
+C00247,U0017,2026-08-16 10:00:00,General health,Answered,3.0,0,0
+C00248,U0034,2026-10-31 10:00:00,Menstrual health,Unanswered,8.0,0,0
+C00249,U0112,2026-11-29 23:00:00,Reproductive health,Unanswered,5.0,0,0
+C00250,U0116,2026-09-30 19:00:00,Reproductive health,Answered,7.0,0,0
+C00251,U0115,2026-10-20 10:00:00,General health,Unanswered,3.0,0,0
+C00252,U0072,2026-12-02 20:00:00,Mental wellbeing,Answered,3.0,0,0
+C00253,U0007,2026-09-12 05:00:00,Menstrual health,Answered,3.0,0,0
+C00254,U0091,2026-10-25 13:00:00,Menstrual health,Unanswered,8.0,0,0
+C00255,U0006,2026-11-19 11:00:00,General health,Answered,8.0,0,0
+C00256,U0064,2026-08-28 23:00:00,Nutrition,Answered,2.0,0,0
+C00257,U0027,2026-09-28 05:00:00,Nutrition,Answered,5.0,0,0
+C00258,U0073,2027-01-19 18:00:00,Nutrition,Answered,1.0,0,0
+C00259,U0068,2026-11-24 05:00:00,Mental wellbeing,Unanswered,4.0,0,0
+C00260,U0099,2026-11-03 21:00:00,Menstrual health,Escalated,1.0,0,0
+C00261,U0037,2026-08-18 12:00:00,Reproductive health,Answered,2.0,0,0
+C00262,U0108,2026-11-03 04:00:00,Menstrual health,Answered,8.0,0,0
+C00263,U0059,2026-10-29 08:00:00,Nearby services,Answered,6.0,0,0
+C00264,U0006,2026-12-16 19:00:00,Mental wellbeing,Answered,3.0,0,0
+C00265,U0028,2026-10-10 20:00:00,Reproductive health,Answered,1.0,0,0
+C00266,U0096,2026-10-02 17:00:00,Nearby services,Answered,7.0,0,0
+C00267,U0033,2026-10-22 07:00:00,Mental wellbeing,Answered,4.0,0,0
+C00268,U0021,2026-11-09 12:00:00,Reproductive health,Answered,3.0,0,0
+C00269,U0016,2026-12-05 15:00:00,Mental wellbeing,Answered,5.0,0,0
+C00270,U0116,2026-11-13 04:00:00,Reproductive health,Answered,6.0,0,0
+C00271,U0066,2026-11-15 15:00:00,Mental wellbeing,Escalated,8.0,0,0
+C00272,U0035,2026-11-20 19:00:00,Mental wellbeing,Answered,7.0,0,0
+C00273,U0104,2026-10-23 19:00:00,Nutrition,Answered,7.0,0,0
+C00274,U0012,2026-09-04 16:00:00,Reproductive health,Unanswered,4.0,0,0
+C00275,U0083,2026-11-04 15:00:00,Nearby services,Answered,2.0,0,0
+C00276,U0038,2026-10-08 13:00:00,Menstrual health,Unanswered,8.0,0,0
+C00277,U0039,2026-08-24 04:00:00,General health,Unanswered,4.0,0,0
+C00278,U0067,2026-10-05 09:00:00,Nearby services,Answered,2.0,0,0
+C00279,U0118,2026-10-14 16:00:00,Menstrual health,Answered,7.0,0,0
+C00280,U0013,2026-12-19 21:00:00,General health,Answered,5.0,0,0
+C00281,U0046,2026-10-07 18:00:00,Menstrual health,Answered,1.0,0,0
+C00282,U0015,2026-11-24 14:00:00,Nutrition,Escalated,7.0,0,0
+C00283,U0006,2026-10-04 13:00:00,General health,Answered,8.0,0,0
+C00284,U0097,2026-12-15 14:00:00,Nearby services,Escalated,6.0,0,0
+C00285,U0118,2026-11-01 06:00:00,Nutrition,Answered,5.0,0,0
+C00286,U0112,2026-11-07 13:00:00,Nearby services,Answered,7.0,0,0
+C00287,U0015,2026-09-02 05:00:00,General health,Answered,7.0,0,0
+C00288,U0112,2027-01-17 23:00:00,Nearby services,Answered,5.0,0,0
+C00289,U0080,2026-11-22 11:00:00,General health,Answered,7.0,0,0
+C00290,U0103,2026-11-09 02:00:00,Nutrition,Answered,4.0,0,0
+C00291,U0015,2026-09-03 22:00:00,Nutrition,Escalated,4.0,0,0
+C00292,U0062,2026-11-30 04:00:00,General health,Answered,4.0,0,0
+C00293,U0012,2026-10-07 14:00:00,Nutrition,Answered,1.0,0,0
+C00294,U0015,2026-09-22 04:00:00,General health,Answered,8.0,0,0
+C00295,U0061,2026-09-03 14:00:00,Nearby services,Answered,5.0,0,0
+C00296,U0073,2026-12-16 01:00:00,Reproductive health,Answered,7.0,0,0
+C00297,U0054,2026-10-11 23:00:00,Nearby services,Answered,5.0,0,0
+C00298,U0005,2026-12-16 12:00:00,Mental wellbeing,Answered,8.0,0,0
+C00299,U0030,2026-08-10 16:00:00,Menstrual health,Answered,6.0,0,0
+C00300,U0071,2026-10-22 08:00:00,General health,Answered,8.0,0,0
+C00301,U0015,2026-11-03 19:00:00,General health,Answered,7.0,0,0
+C00302,U0003,2026-08-24 09:00:00,General health,Answered,6.0,0,0
+C00303,U0057,2026-11-23 16:00:00,Nutrition,Answered,6.0,0,0
+C00304,U0118,2026-12-25 22:00:00,General health,Answered,5.0,0,0
+C00305,U0093,2026-09-29 13:00:00,General health,Answered,6.0,0,0
+C00306,U0102,2026-11-29 05:00:00,Nearby services,Answered,2.0,0,0
+C00307,U0086,2026-10-09 04:00:00,Nutrition,Answered,8.0,0,0
+C00308,U0013,2026-12-13 15:00:00,Reproductive health,Answered,1.0,0,0
+C00309,U0003,2026-09-18 08:00:00,Reproductive health,Answered,3.0,0,0
+C00310,U0106,2026-10-23 01:00:00,Menstrual health,Answered,2.0,0,0
+C00311,U0080,2026-10-04 03:00:00,Nearby services,Answered,5.0,0,0
+C00312,U0044,2026-10-28 01:00:00,Nearby services,Answered,3.0,0,0
+C00313,U0110,2026-12-12 19:00:00,General health,Answered,1.0,0,0
+C00314,U0119,2026-10-04 14:00:00,Menstrual health,Unanswered,2.0,0,0
+C00315,U0106,2026-10-30 01:00:00,Nearby services,Answered,2.0,0,0
+C00316,U0112,2026-11-20 11:00:00,Nutrition,Answered,8.0,0,0
+C00317,U0098,2026-11-01 15:00:00,General health,Escalated,3.0,0,0
+C00318,U0083,2026-12-01 10:00:00,Nutrition,Answered,4.0,0,0
+C00319,U0057,2026-12-17 00:00:00,Nutrition,Escalated,8.0,0,0
+C00320,U0044,2026-10-19 16:00:00,Nutrition,Answered,6.0,0,0
+C00321,U0092,2026-11-18 11:00:00,General health,Answered,3.0,0,0
+C00322,U0097,2026-11-27 13:00:00,Nutrition,Answered,7.0,0,0
+C00323,U0053,2026-11-26 14:00:00,Nearby services,Escalated,6.0,0,0
+C00324,U0004,2026-10-21 04:00:00,Menstrual health,Answered,2.0,0,0
+C00325,U0011,2026-09-21 10:00:00,Mental wellbeing,Unanswered,3.0,0,0
+C00326,U0056,2026-10-31 12:00:00,Menstrual health,Answered,3.0,0,0
+C00327,U0116,2026-11-09 01:00:00,General health,Unanswered,5.0,0,0
+C00328,U0054,2026-09-29 21:00:00,General health,Answered,5.0,0,0
+C00329,U0093,2026-09-20 11:00:00,Menstrual health,Escalated,3.0,0,0
+C00330,U0090,2026-12-02 14:00:00,General health,Answered,8.0,0,0
+C00331,U0090,2026-11-25 20:00:00,Mental wellbeing,Answered,5.0,0,0
+C00332,U0011,2026-08-13 17:00:00,Reproductive health,Answered,3.0,0,0
+C00333,U0067,2026-10-20 09:00:00,Nutrition,Answered,5.0,0,0
+C00334,U0067,2026-09-24 20:00:00,Nutrition,Answered,5.0,0,0
+C00335,U0031,2026-09-15 23:00:00,Mental wellbeing,Unanswered,2.0,0,0
+C00336,U0094,2026-11-02 11:00:00,Reproductive health,Answered,6.0,0,0
+C00337,U0016,2026-11-03 20:00:00,Menstrual health,Answered,1.0,0,0
+C00338,U0059,2026-09-22 07:00:00,General health,Unanswered,4.0,0,0
+C00339,U0045,2026-10-02 09:00:00,General health,Escalated,3.0,0,0
+C00340,U0092,2026-11-13 16:00:00,General health,Answered,6.0,0,0
+C00341,U0067,2026-10-25 06:00:00,Reproductive health,Answered,3.0,0,0
+C00342,U0092,2026-11-19 13:00:00,Menstrual health,Answered,7.0,0,0
+C00343,U0114,2026-10-28 15:00:00,Nutrition,Answered,6.0,0,0
+C00344,U0087,2026-10-22 12:00:00,Nearby services,Answered,7.0,0,0
+C00345,U0112,2026-11-27 18:00:00,Mental wellbeing,Answered,8.0,0,0
+C00346,U0089,2026-11-24 23:00:00,Mental wellbeing,Escalated,3.0,0,0
+C00347,U0065,2026-11-02 15:00:00,General health,Answered,2.0,0,0
+C00348,U0089,2026-10-20 14:00:00,Mental wellbeing,Answered,3.0,0,0
+C00349,U0072,2026-10-26 03:00:00,Nearby services,Escalated,2.0,0,0
+C00350,U0016,2026-12-14 18:00:00,Reproductive health,Answered,3.0,0,0
+C00351,U0016,2026-12-14 09:00:00,Reproductive health,Answered,8.0,0,0
+C00352,U0004,2026-09-13 04:00:00,Nearby services,Answered,5.0,0,0
+C00353,U0114,2026-11-17 06:00:00,Nutrition,Escalated,8.0,0,0
+C00354,U0001,2026-11-05 17:00:00,Reproductive health,Answered,1.0,0,0
+C00355,U0054,2026-10-09 18:00:00,Reproductive health,Answered,6.0,0,0
+C00356,U0101,2026-11-21 15:00:00,General health,Escalated,3.0,0,0
+C00357,U0098,2026-09-15 16:00:00,General health,Answered,8.0,0,0
+C00358,U0086,2026-10-05 04:00:00,General health,Answered,7.0,0,0
+C00359,U0050,2026-10-27 12:00:00,Reproductive health,Answered,8.0,0,0
+C00360,U0095,2026-09-10 20:00:00,Menstrual health,Escalated,1.0,0,0
+C00361,U0074,2026-12-11 22:00:00,Reproductive health,Answered,2.0,0,0
+C00362,U0083,2026-12-26 02:00:00,Nutrition,Unanswered,1.0,0,0
+C00363,U0073,2027-01-01 06:00:00,Mental wellbeing,Answered,1.0,0,0
+C00364,U0016,2027-01-20 17:00:00,Nutrition,Unanswered,5.0,0,0
+C00365,U0101,2026-10-30 07:00:00,General health,Escalated,8.0,0,0
+C00366,U0011,2026-10-16 19:00:00,Reproductive health,Answered,1.0,0,0
+C00367,U0063,2026-08-16 10:00:00,Mental wellbeing,Answered,1.0,0,0
+C00368,U0111,2026-11-10 10:00:00,Mental wellbeing,Answered,2.0,0,0
+C00369,U0013,2026-12-29 05:00:00,Reproductive health,Answered,5.0,0,0
+C00370,U0099,2026-09-12 04:00:00,Reproductive health,Unanswered,3.0,0,0
+C00371,U0008,2027-01-03 10:00:00,Nutrition,Answered,1.0,0,0
+C00372,U0039,2026-09-23 03:00:00,Reproductive health,Answered,6.0,0,0
+C00373,U0034,2026-12-04 03:00:00,Menstrual health,Answered,4.0,0,0
+C00374,U0064,2026-10-18 16:00:00,Mental wellbeing,Unanswered,5.0,0,0
+C00375,U0008,2026-11-26 14:00:00,Nearby services,Answered,8.0,0,0
+C00376,U0004,2026-10-17 20:00:00,Nutrition,Unanswered,1.0,0,0
+C00377,U0035,2026-11-18 18:00:00,General health,Answered,3.0,0,0
+C00378,U0039,2026-10-16 13:00:00,Mental wellbeing,Answered,4.0,0,0
+C00379,U0101,2026-10-22 11:00:00,Nearby services,Unanswered,4.0,0,0
+C00380,U0069,2026-11-19 17:00:00,Mental wellbeing,Answered,8.0,0,0
+C00381,U0107,2026-11-30 09:00:00,General health,Unanswered,1.0,0,0
+C00382,U0008,2026-12-17 08:00:00,Nearby services,Answered,7.0,0,0
+C00383,U0045,2026-11-13 06:00:00,Nearby services,Escalated,5.0,0,0
+C00384,U0006,2026-10-14 23:00:00,Nearby services,Answered,5.0,0,0
+C00385,U0012,2026-10-19 22:00:00,Menstrual health,Escalated,5.0,0,0
+C00386,U0113,2026-10-11 06:00:00,Nearby services,Answered,6.0,0,0
+C00387,U0114,2026-11-24 20:00:00,Reproductive health,Unanswered,8.0,0,0
+C00388,U0035,2026-10-10 21:00:00,Reproductive health,Answered,8.0,0,0
+C00389,U0077,2026-10-02 00:00:00,General health,Answered,1.0,0,0
+C00390,U0078,2026-11-29 00:00:00,Menstrual health,Answered,7.0,0,0
+C00391,U0072,2026-11-10 12:00:00,Nearby services,Answered,2.0,0,0
+C00392,U0069,2026-09-29 21:00:00,Mental wellbeing,Answered,6.0,0,0
+C00393,U0105,2026-09-28 19:00:00,Reproductive health,Answered,1.0,0,0
+C00394,U0016,2026-12-26 11:00:00,Nutrition,Answered,4.0,0,0
+C00395,U0096,2026-09-25 08:00:00,General health,Unanswered,6.0,0,0
+C00396,U0025,2026-10-19 19:00:00,General health,Answered,4.0,0,0
+C00397,U0030,2026-10-05 11:00:00,Menstrual health,Answered,4.0,0,0
+C00398,U0001,2026-11-15 20:00:00,Mental wellbeing,Answered,5.0,0,0
+C00399,U0073,2026-12-30 15:00:00,Nutrition,Answered,3.0,0,0
+C00400,U0009,2026-10-30 04:00:00,General health,Answered,5.0,0,0
+C00401,U0120,2026-11-06 07:00:00,Nearby services,Answered,5.0,0,0
+C00402,U0025,2026-10-10 22:00:00,General health,Answered,5.0,0,0
+C00403,U0088,2026-12-02 14:00:00,Menstrual health,Unanswered,1.0,0,0
+C00404,U0110,2026-11-18 13:00:00,Mental wellbeing,Answered,8.0,0,0
+C00405,U0064,2026-09-29 16:00:00,Menstrual health,Escalated,4.0,0,0
+C00406,U0007,2026-09-18 13:00:00,Nearby services,Answered,1.0,0,0
+C00407,U0051,2026-10-01 10:00:00,Menstrual health,Escalated,1.0,0,0
+C00408,U0095,2026-09-03 22:00:00,Mental wellbeing,Unanswered,4.0,0,0
+C00409,U0026,2026-10-16 10:00:00,Reproductive health,Answered,2.0,0,0
+C00410,U0004,2026-10-26 13:00:00,Menstrual health,Answered,6.0,0,0
+C00411,U0108,2026-10-25 07:00:00,Menstrual health,Answered,6.0,0,0
+C00412,U0107,2026-09-18 10:00:00,Nearby services,Escalated,2.0,0,0
+C00413,U0100,2026-12-14 19:00:00,Mental wellbeing,Answered,8.0,0,0
+C00414,U0075,2026-09-07 02:00:00,Menstrual health,Unanswered,7.0,0,0
+C00415,U0041,2026-10-08 04:00:00,Menstrual health,Unanswered,8.0,0,0
+C00416,U0008,2026-11-24 19:00:00,General health,Answered,2.0,0,0
+C00417,U0087,2026-08-23 17:00:00,Menstrual health,Answered,7.0,0,0
+C00418,U0052,2026-09-22 19:00:00,Mental wellbeing,Answered,1.0,0,0
+C00419,U0059,2026-09-28 14:00:00,Mental wellbeing,Escalated,2.0,0,0
+C00420,U0044,2026-12-05 21:00:00,Menstrual health,Answered,6.0,0,0
+C00421,U0076,2026-10-06 03:00:00,Menstrual health,Answered,2.0,0,0
+C00422,U0076,2026-10-06 18:00:00,Nutrition,Answered,5.0,0,0
+C00423,U0046,2026-10-28 15:00:00,General health,Answered,3.0,0,0
+C00424,U0032,2026-10-19 01:00:00,Menstrual health,Answered,7.0,0,0
+C00425,U0066,2027-01-12 11:00:00,Reproductive health,Answered,3.0,0,0
+C00426,U0019,2026-12-02 09:00:00,Nearby services,Answered,6.0,0,0
+C00427,U0002,2026-10-23 18:00:00,General health,Answered,1.0,0,0
+C00428,U0031,2026-10-11 17:00:00,Menstrual health,Answered,4.0,0,0
+C00429,U0026,2026-12-15 06:00:00,Menstrual health,Answered,8.0,0,0
+C00430,U0089,2026-11-21 19:00:00,General health,Answered,6.0,0,0
+C00431,U0079,2026-10-07 13:00:00,Reproductive health,Answered,8.0,0,0
+C00432,U0113,2026-08-22 15:00:00,Nutrition,Unanswered,4.0,0,0
+C00433,U0089,2026-10-22 14:00:00,Nearby services,Answered,8.0,0,0
+C00434,U0095,2026-09-17 23:00:00,Mental wellbeing,Answered,3.0,0,0
+C00435,U0106,2026-08-20 11:00:00,Menstrual health,Answered,1.0,0,0
+C00436,U0072,2026-09-23 04:00:00,Reproductive health,Answered,6.0,0,0
+C00437,U0006,2026-09-27 06:00:00,Nutrition,Answered,4.0,0,0
+C00438,U0114,2026-11-14 23:00:00,Nutrition,Answered,4.0,0,0
+C00439,U0023,2026-10-19 00:00:00,Nutrition,Escalated,2.0,0,0
+C00440,U0003,2026-08-21 12:00:00,General health,Escalated,2.0,0,0
+C00441,U0044,2026-10-09 09:00:00,Mental wellbeing,Answered,6.0,0,0
+C00442,U0085,2026-10-16 16:00:00,Nearby services,Escalated,2.0,0,0
+C00443,U0016,2026-11-15 04:00:00,Nutrition,Answered,7.0,0,0
+C00444,U0089,2026-11-09 10:00:00,Nearby services,Answered,4.0,0,0
+C00445,U0118,2026-10-14 19:00:00,Nearby services,Answered,5.0,0,0
+C00446,U0102,2026-10-19 10:00:00,Nutrition,Answered,5.0,0,0
+C00447,U0112,2026-11-10 16:00:00,Nearby services,Escalated,4.0,0,0
+C00448,U0094,2026-11-05 15:00:00,General health,Answered,3.0,0,0
+C00449,U0066,2026-12-09 20:00:00,Nearby services,Answered,8.0,0,0
+C00450,U0023,2026-11-04 22:00:00,Reproductive health,Answered,8.0,0,0
